@@ -1,5 +1,12 @@
 # Feature Selection for Efficient DEUB-Based Network Intrusion Detection
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logoColor=white&logo=python)](https://www.python.org/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-F37626?style=flat&logoColor=white&logo=jupyter)](https://jupyter.org/)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logoColor=white&logo=numpy)](https://numpy.org/)
+[![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logoColor=white&logo=pandas)](https://pandas.pydata.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logoColor=white&logo=scikitlearn)](https://scikit-learn.org/)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat&logoColor=white)](https://matplotlib.org/)
+
 Research code accompanying the paper **"Feature Selection for Efficient DEUB-Based Network Intrusion Detection"** (Aaleen Zainab, Aliza Saadi, Vanya Shafiq, Nabeelah Maryam).
 
 Network Intrusion Detection Systems (NIDS) built on the **Dynamic Ensemble Undersampling Boosting (DEUB)** method reach F1-scores of 0.99+ on imbalanced traffic data, but training on the full high-dimensional flow dataset makes models large, slow to train, and memory-hungry — a problem for deployment on resource-constrained networks. This project tests whether adding a **Random-Forest-based feature selection step** ahead of DEUB can shrink that cost without hurting detection quality: a "base" pipeline (all 71 flow features) is compared against an "improved" pipeline (top-30 features by RF + permutation importance) across five classifiers.
